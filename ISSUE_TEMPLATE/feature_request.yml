@@ -1,0 +1,55 @@
+name: Feature Request
+description: Suggest a new feature or improvement
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement. Real-world use cases from healthcare, crisis response, or humanitarian work are especially valuable — don't worry about whether a feature is technically feasible, just describe the need.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the challenge or gap this feature would address. Context from your field is very helpful.
+      placeholder: "In my work as a [nurse / crisis coordinator / aid worker / developer], I often need to... but currently there's no way to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: What would you like to see? How would it work?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Relevant domain
+      description: Which area does this feature relate to?
+      options:
+        - Health Technology
+        - Crisis Management
+        - Humanitarian Tools
+        - General / Cross-cutting
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Have you tried workarounds? Are there existing tools that do something similar?
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Mockups, research papers, related issues, or any other context.
+    validations:
+      required: false
