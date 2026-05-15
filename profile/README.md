@@ -8,11 +8,11 @@ We build practical, accessible tools that address real-world challenges in healt
 
 ## 🌍 What We Work On
 
-| Focus Area | What We Build |
-|-----------|--------------|
-| **Health Technology** | Digital health tools, medical data analysis, healthcare accessibility software |
+| Focus Area           | What We Build                                                                    |
+| -------------------- | -------------------------------------------------------------------------------- |
+| **Health Technology** | Digital health tools, medical data analysis, healthcare accessibility software  |
 | **Crisis Management** | Emergency response systems, disaster coordination, real-time situational awareness |
-| **Humanitarian Tools** | Resource allocation, aid logistics, community support platforms |
+| **Humanitarian Tools** | Resource allocation, aid logistics, community support platforms                |
 
 Our tools are designed for constrained environments first: low bandwidth, limited hardware, and users who aren't software engineers.
 
@@ -22,9 +22,9 @@ Our tools are designed for constrained environments first: low bandwidth, limite
 
 <!-- Pin your best repos on the org page (Settings → Customize pins) and list them here -->
 
-| Project | Description | Status |
-|---------|-------------|--------|
-| *(Coming soon)* | First projects in progress | 🔨 Building |
+| Project         | Description                 | Status        |
+| --------------- | --------------------------- | ------------- |
+| *(Coming soon)* | First projects in progress  | 🔨 Building   |
 
 *Browse all repositories →* [github.com/orgs/JigsawFlux/repositories](https://github.com/orgs/JigsawFlux/repositories)
 
@@ -48,7 +48,7 @@ We welcome contributions from everyone — you don't need to be a developer.
 3. Read [CONTRIBUTING.md](https://github.com/JigsawFlux/.github/blob/main/CONTRIBUTING.md)
 4. Fork → fix → open a PR
 
-Full guide: **[jigsawflux.github.io/contribute.html](https://jigsawflux.github.io/contribute.html)**
+Full guide: **[jigsawflux.org/contribute.html](https://jigsawflux.org/contribute.html)**
 
 ---
 
@@ -60,7 +60,7 @@ All contributors follow our [Code of Conduct](https://github.com/JigsawFlux/.git
 
 ## 🌐 Website
 
-**[jigsawflux.github.io](https://jigsawflux.github.io)** — projects, mission, and how to contribute
+**[jigsawflux.org](https://jigsawflux.org)** — projects, mission, and how to contribute
 
 ---
 
