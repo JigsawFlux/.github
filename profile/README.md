@@ -2,7 +2,7 @@
 
 > Open-source solutions for health, crisis management, and humanitarian causes
 
-We build practical, accessible tools that address real-world challenges in healthcare, emergency response, and social good — free and open to everyone.
+We build practical AI tools for duty-of-care challenges — digital safety, NHS access, and graduate employment — designed for real users, not engineers. Free and open to everyone.
 
 ---
 
@@ -20,11 +20,11 @@ Our tools are designed for constrained environments first: low bandwidth, limite
 
 ## 🚀 Featured Projects
 
-<!-- Pin your best repos on the org page (Settings → Customize pins) and list them here -->
-
-| Project         | Description                 | Status        |
-| --------------- | --------------------------- | ------------- |
-| *(Coming soon)* | First projects in progress  | 🔨 Building   |
+| Project | What It Solves | Tech | Status |
+| --- | --- | --- | --- |
+| [**verification-agent**](https://github.com/JigsawFlux/verification-agent) | Checks URLs and forwarded messages for misinformation, scams, and PII risk — plain-English verdict with reasoning shown | Python · LangGraph · Claude Sonnet 5 | ✅ Live · 160 tests |
+| [**appointment-guardian**](https://github.com/JigsawFlux/appointment-guardian) | Recovers likely-missed NHS outpatient appointments and safely reuses released slots — no clinical decision-making | Python · LangGraph · Claude | ✅ Live |
+| [**graduate-career-navigator**](https://github.com/JigsawFlux/graduate-career-navigator) | Local, read-only job-match assistant for UK graduates — ONS salary benchmarking, honest fit scores, no auto-apply | Python · LangGraph · Claude | ✅ Live |
 
 *Browse all repositories →* [github.com/orgs/JigsawFlux/repositories](https://github.com/orgs/JigsawFlux/repositories)
 
